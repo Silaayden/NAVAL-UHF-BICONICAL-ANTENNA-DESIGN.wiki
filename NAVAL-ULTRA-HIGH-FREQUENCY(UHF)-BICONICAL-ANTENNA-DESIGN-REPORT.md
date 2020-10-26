@@ -60,7 +60,9 @@ After making the necessary geometry calculations, antenna parameters were determ
 
 The third one is radiation resistance, antenna's feed--point resistance which is approximately fifty ohm. If the radiation resistance increases, radiation and power of antenna also increases. Radiation resistance was calculated as 50.0014 Ω. The fourth one is directivity, antenna’s radiation intensity is focused in a particular direction. “Ho” represents the current which was taken one amper as reference. Then directivty was calculated as 2.4 .
 
-<h4>Figure 10. The Formula of Radiation Resistance Figure 11. The Formula of Directiviy</h4>
+<h4>Figure 10. The Formula of Radiation Resistance</h4>
+
+<h4>Figure 11. The Formula of Directiviy</h4>
 
 The fifth one is effective area of antenna which absorbs most of the power from the incoming wave front. Affective ares aproximattely 0.2 𝑚2. Then, voltage and current were calculated using the equations below. Voltage is approximately 314.15 Volts and current is 6.28 A.
 <h4>Figure 12. The Formula of Voltage</h4> <h4>Figure 13. The Formula of Current</h4> The sixth one is poynting vector which is a quantity describing the magnitude and direction of the flow of energy in electromagnetic waves. If it was integrated, it gives total radiated power. Poynting vector is 49.99 W/𝑚2.
