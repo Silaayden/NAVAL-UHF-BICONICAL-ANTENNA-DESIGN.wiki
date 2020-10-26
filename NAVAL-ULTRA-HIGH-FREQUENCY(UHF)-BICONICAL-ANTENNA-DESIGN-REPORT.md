@@ -6,51 +6,69 @@ Welcome to the NAVAL-ULTRA-HIGH-FREQUENCY-UHF-BICONICAL-ANTENNA-DESIGN wiki!
 
 
 This project describes the design of an ultra high frequency (UHF) naval biconical antenna operating in the 300MHz–500MHz frequency band. The new method for designing an UHF biconical antenna will be given. The antenna was fed internally and the purpose of this design is to make the antenna directive by changing the size and angle of the antenna. The directive antenna design which can be used at low frequencies was provided.
-1. Introduction
+
+##1. Introduction##
+
 The wideband characteristic antennas are broadly used by some applications wireless systems. [1] The biconical antenna which is mentioned in this project is one of the examples of a wideband antenna. The usage areas of biconical antenna are boat, ships, resorts, hotel, restaurants and campgrounds but our project focused on ship communication. The benefits of the biconical antenna are as follows; radiates and receives all energy equally all directions, antenna provides good all around coverage and receives signals from uncertain directions, antenna has broadband characteristics.[2] The omnidirectional antenna is a group of antenna that radiates equally radio power in all directions perpendicular to an axis which is azimuthal directions, with power varying with angle to the axis which is elevation angle decreasing to zero on the axis. If this graphed in three dimensions, this radiation pattern is frequently described like a doughnut shaped. [3] In this project, the working frequency range of our antenna was chosen as 300 MHz-500MHz which is in the Ultra High Frequency (UHF) . Ultra high frequency refers to the band of electromagnetic radiation with a radio frequency range between 300 MHz and 3 GHz. The UHF radiations are minimum affected by environmental factors. Thus, UHF are usually used for radio transmission, TV and channel broadcasting. Also, UHF have strong directivity.[7] The antenna is portable thanks to this range and we are not in the microwave band at the same time. In this paper, antenna is converted to transmission line and make the calculations by using the smith chart. The Smith Chart is a useful tool for visualizing the impedance of a transmission line and antenna system like a function of frequency. The Smith Charts can be used to improve working principle of transmission lines and their behavior in terms of impedance. Also, it is used to display an physical antenna's impedance and impedance matching.[4] The program used in this project is CST Studio Suite which is a high performance three dimension electromagnetic (EM) analysis software package for designing, optimizing and analyzing EM components and systems. It provides easy design decisions based on simulation results after designing the antenna. [5] While doing research for our project, related projects were found to biconic antenna design. One of them is a biconic antenna project designed by M.A.Khadar Baba and Sneha Talari in 2017. This antenna is designed for the retention of electromagnetic waves in the frequency band of 0.5‐18 GHz by researchers. The biconical antenna is designed and simulated to operate within the specified frequency range with maximum the voltage standing wave ratio (VSWR) 2.5:1 and omnidirectional pattern in azimuth plane. The researchers said that all parameters which are the gap between the cones (g), the conical length (l), the cone height (h), the cone angle (α) and the radius of the cone (r) were taken as variables and optimized to achieve the desired results . All taken parameter is shown figure 1.
-3
-Figure 1. Antenna Parameters[6]
+
+#Figure 1. Antenna Parameters[6]#
+
 The values of cone angle (α), the radius of the cone (r) and the cone height (h) were calculated by using trigonometry which is “tan(𝛼/2)=r/h”. The parameters of outer and inner radius of the cone are 10cm and 0.51cm respectively and the height of the cone is 6.5 cm. There is a port between the two cone which is called gap is 0.5 cm and width is also 0.5 cm. The biconical antenna is excited by 50 ohm coaxial connector, this means that the two metallic cones are separated from each other thanks to the gap. As mentioned here, the antenna was fed from the middle part, similar to our project. Using the specified parameters, the antenna is designed by using CST Microwave Studio.[6] The simulation results were validated by the experiments and the fabricated antennas worked with desired range and features. The fabricated antenna shown in figure 1. For the material of the antenna, FR4 material can be used as an example. FR-4 is very cheap material and it has great mechanical properties and it is ideal for a wide range of electronic component applications.[8]
-Figure 2. The Fabricated Biconical Antenna[8]
-2. Requirements
+
+#Figure 2. The Fabricated Biconical Antenna[8]#
+
+
+##2. Requirements##
+
 • Design via CST Studio Suite 2018
 •Radiation pattern test by using Matlab
-4
-3. Materials and Methods
-3.1. Section for Designing a Biconical Antenna
+
+##3. Materials and Methods##
+
+#3.1. Section for Designing a Biconical Antenna#
+
 In this section, geometric calculations of the dimensions of the biconical antenna are given. The dimensions of the antenna and how these dimensions are calculated are clearly explained. First of all , our antenna system can be reduced to the transmission line, if we assume that we are in the far field region. If the effect of the end caps of the cone is neglected, the finite length biconical antenna can be treated as a transmission line shown in figure 3 having a characteristic impedance Zc, load impedance Zl.
 Figure 3. Conversion of Biconical Antenna to Transmission Line
 Using the related equations shown below, the impedance value on the line was found, then the load impedance was normalized to 50 Ω. Input Impedance Zi at the input terminals,
 Impedance between the current maximums,
 𝑋𝑚 and 𝑅𝑚 in the equation 𝑍𝑚 are explained as follows;
-5
+
 Load Impedance ZL is explained as follows,
 If 𝛽𝑥=𝜋2 then, 𝑍𝐿 = 𝑍2𝑘 / 𝑍𝑚 . Using the equations mentioned above, Zl = 3.835-15.335j was found [9]. When this value was normalized to 50 Ω, it was found as Zl (normalized) = 0.0767-0.3067j. Now, the problem is finding the length of transmission line , so Smith Chart was used.
-Figure 4. Smith Chart
+
+#Figure 4. Smith Chart#
+
 The length of the transmission line corresponds to the length of the biconical antenna. The normalized impedance value is the point marked on the smith graph. This point is Zl (normalized) = 0.0767-0.3067j point as mentioned earlier. The length drawn from the center to this point, gives us the radius of SWR circle. The SWR circle is which is shown with red color circle. We need to start at Zl (normalized) point and go clockwise to the generator. The last point is the open circuit point. The starting point is 0.05 λ so the lmin is 0.05 λ which is blue line. Moving from this point towards 0.25 λ , it is seen that the length of 𝑙𝑚𝑎𝑥 indicated by the green line is 0.30 λ. So, transmission line length is 0.3 λ . 0.3 λ is equal to 30 cm.
-6
+
 As mentioned before , the antenna length is equal to the length of the transmission line. Thus the antenna lenght 2l ,was found 30 cm. After the Smith Chart calculations, the length of the transmission line, which is the length of the cone, was determined. As mentioned earlier, the antenna was converted to the transmission line, and after the necessary calculations were made, the transmission line was turned back to the antenna as shown in Figure 5. Using the right side of the equation that matches our line with 50 Ω , the angle value of 66.79 ° was determined.
 Figure 5. The Conversion to Transmission Line
 With the calculations made so far, cone angle and antenna lenght were found. Thus we were able to calculate the radius. After finding the radius R and length L, we calculated the height as h. The height value was calculated with triangular geometry relations as 12.5234 cm. Calculations and results are shown in Figure 6.
-Figure 6. Calculations and Results
+
+#Figure 6. Calculations and Results#
+
 A gap is left between the two cones to feed the antenna. The gap length is 0.3125 cm. The gap between the cone elements was calculated with the reference [6]. In the article mentioned in the reference, the section containing the calculations related to the antenna sizes was examined.
-7
+
 In this part of the article, the gap length was taken as 2.5 mm for a biconical antenna with a length of 12 cm. When the correct proportion was made for the antenna with a length of 15 cm, the gap length was found to be 3.125 mm, that is 0.3125 cm.
-Figure 7. The Calculation of Gap
+
+#Figure 7. The Calculation of Gap#
+
 The gap length was split into two parts to provide an equal amount of feeding between the two cones. The height of the cone to be used for simulation was calculated, the value of the gap length subtracted from h is the h' value.
 Figure 8. The Calculation of the Cone Height
 After making the necessary geometry calculations, antenna parameters were determined.[10] The first one is radiation pattern which represents the energy radiated by the antenna, our pattern of biconical antenna shown in CST simulation results. The second one is total radiated power which measure of how much power is radiated by antenna. Our total radiated power is approximately 1 kilowatt. Z zero is space impedance and its value is 377 Ω.
-Figure 9. Total Radiated Power
-8
+
+#Figure 9. Total Radiated Power#
+
 The third one is radiation resistance, antenna's feed--point resistance which is approximately fifty ohm. If the radiation resistance increases, radiation and power of antenna also increases. Radiation resistance was calculated as 50.0014 Ω. The fourth one is directivity, antenna’s radiation intensity is focused in a particular direction. “Ho” represents the current which was taken one amper as reference. Then directivty was calculated as 2.4 .
-Figure 10. The Formula of Radiation Resistance Figure 11. The Formula of Directiviy
+
+#Figure 10. The Formula of Radiation Resistance Figure 11. The Formula of Directiviy#
+
 The fifth one is effective area of antenna which absorbs most of the power from the incoming wave front. Affective ares aproximattely 0.2 𝑚2. Then, voltage and current were calculated using the equations below. Voltage is approximately 314.15 Volts and current is 6.28 A.
-Figure 12. The Formula of Voltage Figure 13. The Formula of Current The sixth one is poynting vector which is a quantity describing the magnitude and direction of the flow of energy in electromagnetic waves. If it was integrated, it gives total radiated power. Poynting vector is 49.99 W/𝑚2.
-Figure 14. The Formula of Effective Area Figure 15. The Formula of Poynting Vector
+#Figure 12. The Formula of Voltage# #Figure 13. The Formula of Current# The sixth one is poynting vector which is a quantity describing the magnitude and direction of the flow of energy in electromagnetic waves. If it was integrated, it gives total radiated power. Poynting vector is 49.99 W/𝑚2.
+#Figure 14. The Formula of Effective Area# #Figure 15. The Formula of Poynting Vector#
 The last one is effective height of antenna which is height of the antenna's center of radiation above the ground which is 0.3m.
-Figure 16. The Formula of Effective Height
-9
-3.2 Section for Designing Biconical Antenna with Internal Feeding
+#Figure 16. The Formula of Effective Height#
+
+##3.2 Section for Designing Biconical Antenna with Internal Feeding
 The radiated fields in Section 1 were similar to the radiated fields of the dipole antenna. Radiation was equal in all directions. In this part, our aim was to add directionality to the antenna. In order to ensure the directionality, the situation where the feeding point was inside the antenna was examined. In this case, the radiated fields go from a single surface with 90° and reflect on the opposite surface. In other words, the angle of reflections must change in order to avoid this interference. In the first calculations, the traveling wave method was applied to solve this problem. When traveling wave is used, the phase angle of the current changes, which causes the beam to bend. In this way, interference with the opposite edge does not need to be taken into account. However, radiation occurs in all directions from the corners of the antenna. The radiation in this corner was not taken into account here, so the results were discontinuous and seemed as no radiated fields at outside of the specified limits.
 Electric field and magnetic field are determined as 𝐸𝜃 and 𝐻𝜑. Here, 𝐻𝜑. equation was chosen for calculation [11].
 𝐻𝜑= 𝐻0𝑠𝑖𝑛𝜃𝑒−𝑗𝑘𝑟𝑟 , 𝐸𝜃= η𝐻𝜑=η𝐻0𝑠𝑖𝑛𝜃𝑒−𝑗𝑘𝑟𝑟
