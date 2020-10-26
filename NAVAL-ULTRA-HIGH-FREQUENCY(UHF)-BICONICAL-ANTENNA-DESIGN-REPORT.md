@@ -53,7 +53,7 @@ In this part of the article, the gap length was taken as 2.5 mm for a biconical 
 <h4>Figure 7. The Calculation of Gap</h4>
 
 The gap length was split into two parts to provide an equal amount of feeding between the two cones. The height of the cone to be used for simulation was calculated, the value of the gap length subtracted from h is the h' value.
-Figure 8. The Calculation of the Cone Height
+<h4>Figure 8. The Calculation of the Cone Height</h4>
 After making the necessary geometry calculations, antenna parameters were determined.[10] The first one is radiation pattern which represents the energy radiated by the antenna, our pattern of biconical antenna shown in CST simulation results. The second one is total radiated power which measure of how much power is radiated by antenna. Our total radiated power is approximately 1 kilowatt. Z zero is space impedance and its value is 377 Ω.
 
 <h4>Figure 9. Total Radiated Power</h4>
