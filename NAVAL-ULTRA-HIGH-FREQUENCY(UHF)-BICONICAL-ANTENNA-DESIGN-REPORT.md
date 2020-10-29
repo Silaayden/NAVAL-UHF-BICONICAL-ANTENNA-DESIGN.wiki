@@ -147,7 +147,7 @@ er2=exp(j.*k.*d.*f2./2).*sin(k.*d.*f2./2)./f2;
 er=(er1+er2).*(u(teta-(pi./2)+tetac)-u(teta-(pi./2)-tetac));
 polar(teta,abs(er));
 (a) (b) (c)
-<h4>Figure 27. Radiated Fields</h4>; (a) 𝛽 =35 ° 𝛼=40 ° , (b) 𝛽 =65 ° 𝛼=70 °, (c) 𝛽 =75 ° 𝛼=80 °
+<h4>Figure 27. Radiated Fields; (a) 𝛽 =35 ° 𝛼=40 ° , (b) 𝛽 =65 ° 𝛼=70 °, (c) 𝛽 =75 ° 𝛼=80 ° </h4>
 In the previous calculation, the rays reflected from the corners were not taken into account. In this part, the radiating areas are calculated by taking these radiation into account. The radiated fields in the antenna are plotted by using Matlab. In order to analyze these fields, different parameters were changed at each step and the results were examined. 𝜽𝒄= 40° l= 𝛌/𝟐 𝜽𝒄= 66.79° l= 𝛌/𝟐
 <h4>Figure 28. Radiated Fields with Increasing Angle</h4>
 
