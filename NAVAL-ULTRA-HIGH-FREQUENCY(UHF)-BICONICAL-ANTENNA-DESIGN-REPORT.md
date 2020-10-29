@@ -105,7 +105,7 @@ After that 3D design of biconical antenna had completed, simulation was started.
 3D far field radiation patterns of the biconical antenna were seen in figure 22. Antenna radiates to all directional equally due to its omni-directional pattern. The expression seen as kR>>1 means that antenna is in far field region. Red areas on the radiation pattern are the most radiated parts. On the green-yellow region, received power and transmitted power of antenna are decreasing as compared to the red region. Directivity and gain parameters at operating frequency range are obtained too. Gain at 300MHz, 400MHz and 500MHz is 1.599dB, 0.7395dB, 0.2411dB respectively.
 (a) (b)
 (c)
-<h4>Figure 22. 3D Far Field Pattern of Biconical Antenna</h4>; (a)300MHz, (b)400MHz, (c)500MHz
+<h4>Figure 22. 3D Far Field Pattern of Biconical Antenna; (a)300MHz, (b)400MHz, (c)500MHz </h4>
 Electric field(E-field) and magnetic field(H-field) propagations were also observed for same frequencies. As shown in figure 23, E-field and H-field propagates perpendicular to each other. Upper image represents electric field and bottom images represents magnetic field. On the perimeter of feed point, propagated fields are concentrating.
 
 <h4>Figure 23. Propagation of E-field and H-field at Center Frequency</h4>: 400 MHz In simulation outputs, S-parameters and VSWR graphs are obtained. S-Parameters represent the input – output relations between ports in an electrical system. S1,1 - S2,2 means reflection coefficient. Resonance frequencies which means power is radiated best are also observed in S1,1 graph [12].As seen in figure 24 S-Parameter graph the lowest reflection coefficient was obtained at 300 MHz which means that accepted and radiated power are the most at that frequency.
