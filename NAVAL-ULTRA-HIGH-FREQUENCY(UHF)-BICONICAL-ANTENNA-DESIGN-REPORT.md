@@ -100,7 +100,7 @@ To avoid this interference between antennas, similar conditions was used. If the
 After that 3D design of biconical antenna had completed, simulation was started. Type of solver was set as time domain solver that can obtain the entire broadband frequency behavior of the simulated device from a single calculation run. Outputs of the simulation are radiation pattern, far field pattern, S-parameters, VSWR at 300MHz, 400MHz and 500MHz.Omni-directional radiation patterns of biconical antenna are seen in figure 21. Azimuth is the top down view of the radiation pattern which is spread out horizontally. As it seen, all of them have same main lobe direction.
 (a) (b)
 (c)
-<h4>Figure 21. Radiation Patterns of Biconical Antenna</h4>; (a) 300MHz, (b) 400MHz, (c) 500MHz
+<h4>Figure 21. Radiation Patterns of Biconical Antenna; (a) 300MHz, (b) 400MHz, (c) 500MHz </h4>
 
 3D far field radiation patterns of the biconical antenna were seen in figure 22. Antenna radiates to all directional equally due to its omni-directional pattern. The expression seen as kR>>1 means that antenna is in far field region. Red areas on the radiation pattern are the most radiated parts. On the green-yellow region, received power and transmitted power of antenna are decreasing as compared to the red region. Directivity and gain parameters at operating frequency range are obtained too. Gain at 300MHz, 400MHz and 500MHz is 1.599dB, 0.7395dB, 0.2411dB respectively.
 (a) (b)
