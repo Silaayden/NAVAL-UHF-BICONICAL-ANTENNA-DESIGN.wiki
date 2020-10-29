@@ -128,7 +128,7 @@ er1=exp(j.*k.*d.*cos(teta-tetac)./2).*sin(k.*d.*cos(teta-tetac))./cos(teta-tetac
 er2=exp(j.*k.*d.*cos(teta-pi+tetac)./2).*sin(k.*d.*cos(teta-pi+tetac))./cos(teta-pi+tetac);
 er=(er1+er2).*(u(teta-tetac)-u(teta-pi+tetac)); polar(teta,abs(er));
 (a) (b) (c)
-<h4>Figure 26. Radiated Fields</h4>; (a) θc = 40° (b) θc = 30° (c) θc = 20°
+<h4>Figure 26. Radiated Fields; (a) θc = 40° (b) θc = 30° (c) θc = 20° </h4>
 
 <h2>6.2 Result of Biconical Antenna with Internal Feeding in Matlab</h2>
 By using interference condition (𝛽<𝛼) for internally feeding, radiated fields were plotted on Matlab for different 𝛽 and 𝛼 values as shown in below figure.
