@@ -166,8 +166,13 @@ We would like to thank our supervisor Prof. Dr. Yusuf Ziya UMUL for his guidance
 
 <h2>10. References</h2>
 [1] Ghalibafan, J. and Hashemi, S. M. Design of an Asymmetric Capped Biconical Antenna for Constant Beam direction over a desired range of frequencies, International Journel of Electronics and Communications, pp. 27-33, 2018.
-[2] “What are Biconical Antennas?” everythingRF. 26 July 2017. Access address: https://www.everythingrf.com/community/what-are-bioconical-antennas [3] “Omnidirectional Antenna’’ Wikipedia. 28 April 2020. Access address: https://en.wikipedia.org/wiki/Omnidirectional_antenna [4] “Smith Chart Basics’’ Microwaves101. 13 June 2020. Access address: https://www.microwaves101.com/encyclopedias/smith-chart-basics [5] “CST STUDIO SUITE’’ Simulia. Access address: https://www.3ds.com/products-services/simulia/products/cst-studio-suite/
-[6] Baba, M.A.K. and Talari, S. Design and Testing of Biconical Antenna, International Journal of Recent Trends in Engineering & Research, pp.139-144,2017. [7] “Ultra High Frequency (UHF)’’Techopedia. Access address: https://www.techopedia.com/definition/9811/ultra-high-frequency-uhf [8] “FR-4’’Wikipedia.12 June 2020. Access address: https://en.wikipedia.org/wiki/FR-4
+[2] “What are Biconical Antennas?” everythingRF. 26 July 2017. Access address: https://www.everythingrf.com/community/what-are-bioconical-antennas 
+[3] “Omnidirectional Antenna’’ Wikipedia. 28 April 2020. Access address: https://en.wikipedia.org/wiki/Omnidirectional_antenna 
+[4] “Smith Chart Basics’’ Microwaves101. 13 June 2020. Access address: https://www.microwaves101.com/encyclopedias/smith-chart-basics 
+[5] “CST STUDIO SUITE’’ Simulia. Access address: https://www.3ds.com/products-services/simulia/products/cst-studio-suite/
+[6] Baba, M.A.K. and Talari, S. Design and Testing of Biconical Antenna, International Journal of Recent Trends in Engineering & Research, pp.139-144,2017. 
+[7] “Ultra High Frequency (UHF)’’Techopedia. Access address: https://www.techopedia.com/definition/9811/ultra-high-frequency-uhf 
+[8] “FR-4’’Wikipedia.12 June 2020. Access address: https://en.wikipedia.org/wiki/FR-4
 [9] Chatterjee Rajeswari. AntennaTheoryandPractice. (2008): p. 83-84.
 [10] Wolff Edward A. Antenna Analysis. (1988): p.93-95.
 [11] Balanis Constantine A. Antenna Theory Analysis and Design. Second Edition. (1996): p.442-447.
